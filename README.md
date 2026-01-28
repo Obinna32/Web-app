@@ -51,18 +51,18 @@ qr_web_app/
 1. **Clone the repository**
    In any terminal, type
    git clone https://github.com/Obinna32/Web-app.git
+
    cd Web-app
 
-Install dependencies
+2. Install dependencies
 pip install flask qrcode[pil]
 
 
-▶️ Running the Application
+##▶️ Running the Application
 Start the Flask server:
-
 python app.py
-Open your browser and visit:
 
+Open your browser and visit:
 http://127.0.0.1:5000/
 
 
